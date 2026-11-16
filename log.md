@@ -2,6 +2,7 @@
 
 ## 2026-11-17
 * git を始め、`ai-workspace/` を記録の対象から外した。
+* `.gitattributes` で、改行コードをLFにそろえた。
 
 ## 2026-11-16
 * [0001: 文書形式の土台としてOKF v0.2を採用する](/decisions/0001-adopt-okf.md) を確定した。
