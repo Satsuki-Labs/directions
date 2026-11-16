@@ -1,0 +1,20 @@
+---
+okf_version: "0.2"
+---
+
+# directions 目次
+
+## documents（文書の書き方）
+* [typeの一覧と変更のルール](/documents/types.md) - 文書に使えるtypeの一覧と、typeを追加・変更するときの手順を定める。
+* [必須のメタデータ](/documents/metadata.md) - 文書の先頭に書くメタデータの必須項目と、その書き方を定める。
+* [人間による確認のルール](/documents/verification.md) - 文書が有効になる条件と、確認の記録のしかたを定める。
+* [Decisionの書き方](/documents/decision-format.md) - 設計判断（Decision）のファイル名、構成、引用と読み取りの書き方を定める。
+* [フォルダ構成と置き場所](/documents/structure.md) - directionsのフォルダの役割と、文書をどこに置くかの決め方を定める。
+
+## decisions（設計判断）
+
+### 有効
+* [0001: 文書形式の土台としてOKF v0.2を採用する](/decisions/0001-adopt-okf.md) - directionsと全プロジェクトの文書を、Open Knowledge Format v0.2を土台にした独自ルールで書く。
+
+### 廃止（deprecated）
+なし
