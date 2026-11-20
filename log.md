@@ -1,5 +1,12 @@
 # 変更履歴
 
+## 2026-11-20
+* `git/` に2つのルールを作り、確定した。
+  * [コミットのルール](/git/commits.md)
+  * [ブランチとPRのルール](/git/pull-requests.md)
+* フォルダ `templates/` を追加し、[プロジェクトのAGENTS.mdのひな型](/templates/project-agents.md) を作って確定した。
+* [フォルダ構成と置き場所](/documents/structure.md) のフォルダ一覧に `templates` を足し、確認し直した。
+
 ## 2026-11-17
 * git を始め、`ai-workspace/` を記録の対象から外した。
 * `.gitattributes` で、改行コードをLFにそろえた。

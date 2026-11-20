@@ -6,6 +6,7 @@ status: stable
 generated: { by: claude/opus-5.5, at: 2026-11-16T23:30:00+09:00 }
 verified:
   - { by: human:satsuki, at: 2026-11-16T23:45:57+09:00 }
+  - { by: human:satsuki, at: 2026-11-20T20:03:23+09:00 }
 folders:
   phase:
     - { name: workflow, role: 進め方とAIとの協働（作業の流れ、止まって聞く場面、報告、承認、ai-workspaceの使い方） }
@@ -25,7 +26,8 @@ folders:
   other:
     - { name: documents, role: 文書の書き方（OKFの独自ルール） }
     - { name: decisions, role: directionsのルールについての判断 }
-    - { name: ai-workspace, role: AIの一時的な作業場所。gitの記録から外す }
+    - { name: templates, role: 新しいプロジェクトを作るときのひな型 }
+    - { name: ai-workspace, role: AIの一時的な作業場所 }
 ---
 
 # フォルダ構成と置き場所
@@ -38,7 +40,7 @@ folders:
 フォルダの一覧と役割は、このファイルのメタデータの `folders` に従う（MUST）。
 - **段階（phase）：** 「いつやるか」で分けたフォルダ。
 - **分野（domain）：** 「何を作るか」で分けたフォルダ。
-- **その他（other）：** 文書の書き方、判断、AIの作業場所。
+- **その他（other）：** 文書の書き方、判断、ひな型、AIの作業場所。
 
 ## 置き場所の決め方
 迷ったら、次の順で決める（MUST）。
