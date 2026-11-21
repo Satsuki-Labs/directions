@@ -1,6 +1,6 @@
 ---
 description: 全プロジェクト共通の作業ルール。役割ごとの決まり、ファイルの形、文書の書き方と、最初に読むものを定める。
-status: draft
+status: stable
 updated: 2026-11-22
 ---
 
@@ -91,7 +91,7 @@ AIは作業を始める前に、次の3つを読む（MUST）。
 ```yaml
 ---
 description: 何のための文書かを1文で。本文で繰り返さない
-status: draft
+status: stable
 updated: 2026-11-22
 ---
 ```

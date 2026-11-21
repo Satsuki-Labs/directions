@@ -1,6 +1,6 @@
 ---
 description: レビューする側とされる側の心構えと、指摘に決着をつけるまでの進め方を定める。
-status: draft
+status: stable
 updated: 2026-11-22
 ---
 
