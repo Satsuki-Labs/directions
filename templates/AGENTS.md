@@ -21,6 +21,7 @@ status: draft
 ## 何がどこにあるか
 | 置き場所 | 中身 |
 |---|---|
+| `docs/VISION.md` | ユーザーの最初の意思（原文） |
 | `docs/STATUS.md` | 全体の現在地と次の作業 |
 | `docs/` | 設計の正本 |
 | `docs/decisions/` | 合意した判断 |
