@@ -23,9 +23,10 @@ status: draft
 |---|---|
 | `docs/VISION.md` | ユーザーの最初の意思（原文） |
 | `docs/STATUS.md` | 全体の現在地と次の作業 |
-| `docs/` | 設計の正本 |
-| `docs/decisions/` | 合意した判断 |
-| `docs/tasks/` | 作業票 |
+| `docs/req-*.md` | 要件 |
+| `docs/spec-*.md` | 仕様 |
+| `docs/decisions/dec-*.md` | 合意した判断 |
+| `docs/tasks/ticket-*.md` | 作業票 |
 | `ai-workspace/` | 画像、出力、下書き（git の外） |
 
 ## このプロジェクトだけのルール
