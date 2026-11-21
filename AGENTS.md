@@ -1,6 +1,6 @@
 ---
 description: 全プロジェクト共通の作業ルール。役割ごとの決まり、ファイルの形、文書の書き方と、最初に読むものを定める。
-status: stable
+status: draft
 updated: 2026-11-22
 ---
 
@@ -99,6 +99,7 @@ updated: 2026-11-22
 - `status` の値は、下の「ステータス」に従う。
 - `PROJECT.md` と `docs/PROGRESS.md` は、書き換えながら使う文書なので、`status` を付けない。
 - `CLAUDE.md` は読み込ませるだけのものなので、メタデータを付けない。
+- `README.md` は人が GitHub で読むものなので、メタデータを付けない。
 
 ### ステータス
 
