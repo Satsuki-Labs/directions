@@ -20,14 +20,4 @@ updated: <YYYY-MM-DD>
 ### <YYYY-MM-DD>
 > <ユーザーの原文>
 
-## 何がどこにあるか
-| 置き場所 | 中身 |
-|---|---|
-| `docs/STATUS.md` | 全体の現在地と次の作業 |
-| `docs/req-*.md` | 要件 |
-| `docs/spec-*.md` | 仕様 |
-| `docs/decisions/dec-*.md` | 合意した判断 |
-| `docs/tasks/ticket-*.md` | 作業票 |
-| `ai-workspace/` | 画像、出力、下書き（git の外） |
-
 ## このプロジェクトだけのルール
