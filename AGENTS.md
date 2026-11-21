@@ -11,6 +11,8 @@
 |---|---|
 | 常に | [人間による確認のルール](/documents/verification.md)：どの文書が有効かの見分け方 |
 | 常に | [目次](/index.md)：ほかのルールはここから探す |
+| 常に | [workflow/](/workflow/) の全ファイル（[調べもののルール](/workflow/research.md) を除く） |
+| 調べものをするとき | [調べもののルール](/workflow/research.md) |
 | 文書を書く・直すとき | [documents/](/documents/) の全ファイル |
 | コミット・push・PRをするとき | [git/](/git/) の全ファイル |
 

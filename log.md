@@ -1,5 +1,15 @@
 # 変更履歴
 
+## 2026-11-21
+* `workflow/` に4つのルールを作り、確定した。
+  * [AIとの協働のルール](/workflow/collaboration.md)
+  * [報告と返答のルール](/workflow/reporting.md)
+  * [記録のルール](/workflow/recording.md)
+  * [調べもののルール](/workflow/research.md)
+* [コミットのルール](/git/commits.md) を、承認なしにコミットしてよいように変え、確認し直した。
+* [ブランチとPRのルール](/git/pull-requests.md) の説明の書き方を報告と返答のルールへのリンクにし、マージにも承認が要ると書いて、確認し直した。
+* `AGENTS.md` の必ず読むものに、`workflow/` を足した。
+
 ## 2026-11-20
 * `git/` に2つのルールを作り、確定した。
   * [コミットのルール](/git/commits.md)

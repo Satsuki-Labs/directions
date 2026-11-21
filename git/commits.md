@@ -6,6 +6,7 @@ status: stable
 generated: { by: claude/opus-5.5, at: 2026-11-20T00:02:00+09:00 }
 verified:
   - { by: human:satsuki, at: 2026-11-20T20:03:23+09:00 }
+  - { by: human:satsuki, at: 2026-11-21T18:19:40+09:00 }
 ---
 
 # コミットのルール
@@ -23,9 +24,8 @@ verified:
 - Decisionに関わるコミットには、本文にそのファイルのパスを書く（MUST）。例：`decisions/0001-adopt-okf.md`
 
 ## 承認
-- AIは、ユーザーの承認なしにコミットしてはならない（MUST NOT）。
-- 作業を始めるときに、ユーザーが「この作業の中のコミットは任せる」と承認した場合は、その作業の範囲で毎回の承認を省いてよい（MAY）。
-- push とPRの作成の承認は、[PRのルール](/git/pull-requests.md) に従う。
+- AIは、ユーザーの承認なしにコミットしてよい（MAY）。コミットは記録で、push するまでは外に出ないため。
+- push、PRの作成、マージの承認は、[PRのルール](/git/pull-requests.md) に従う。
 
 ## リポジトリに入れないもの・そろえるもの
 - `.gitignore` で `ai-workspace/` を記録の対象から外す（MUST）。
