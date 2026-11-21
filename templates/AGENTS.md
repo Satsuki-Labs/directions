@@ -12,7 +12,6 @@ updated: <YYYY-MM-DD>
 | 置き場所 | 中身 |
 |---|---|
 | `PROJECT.md` | 設定、will、このプロジェクトだけのルール |
-| `docs/STATUS.md` | 全体の現在地と次の作業 |
 | `docs/req-*.md` | 要件 |
 | `docs/spec-*.md` | 仕様 |
 | `docs/decisions/dec-*.md` | 合意した判断 |
