@@ -1,6 +1,5 @@
 ---
 description: directions 自身の設定と、このリポジトリだけのルール。
-status: draft
 updated: 2026-11-22
 ---
 

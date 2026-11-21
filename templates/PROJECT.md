@@ -1,6 +1,5 @@
 ---
 description: <このプロジェクトが何かを1文で>
-status: draft
 updated: <YYYY-MM-DD>
 ---
 
