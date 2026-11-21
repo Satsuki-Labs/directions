@@ -6,12 +6,12 @@ updated: <YYYY-MM-DD>
 
 # <プロジェクト名>
 
-全プロジェクト共通のルールは directions にある。進め方は directions の project.md に従う。
+全プロジェクト共通のルールは directions の AGENTS.md にある。このプロジェクトだけのことは PROJECT.md にある。
 
 ## 何がどこにあるか
 | 置き場所 | 中身 |
 |---|---|
-| `docs/VISION.md` | ユーザーの最初の意思（原文） |
+| `PROJECT.md` | 設定、will、このプロジェクトだけのルール |
 | `docs/STATUS.md` | 全体の現在地と次の作業 |
 | `docs/req-*.md` | 要件 |
 | `docs/spec-*.md` | 仕様 |
