@@ -17,6 +17,9 @@ okf_version: "0.2"
 * [記録のルール](/workflow/recording.md) - ユーザーの指摘をルールに残す手順と、Decisionを作るタイミングを定める。
 * [調べもののルール](/workflow/research.md) - 調べものをするときの情報源の使い分けを定める。
 
+## review（レビュー）
+* [レビューの原則](/review/principles.md) - レビューする側とされる側の心構えと、指摘に決着をつけるまでの進め方を定める。
+
 ## git（git・GitHub・PR）
 * [コミットのルール](/git/commits.md) - コミットの単位、メッセージの書き方、承認、リポジトリに入れるものを定める。
 * [ブランチとPRのルール](/git/pull-requests.md) - リポジトリごとの進め方、ブランチ、PRの大きさと書き方、マージのしかたを定める。

@@ -13,6 +13,7 @@
 | 常に | [目次](/index.md)：ほかのルールはここから探す |
 | 常に | [workflow/](/workflow/) の全ファイル（[調べもののルール](/workflow/research.md) を除く） |
 | 調べものをするとき | [調べもののルール](/workflow/research.md) |
+| レビューをする・受けるとき | [review/](/review/) の全ファイル |
 | 文書を書く・直すとき | [documents/](/documents/) の全ファイル |
 | コミット・push・PRをするとき | [git/](/git/) の全ファイル |
 
