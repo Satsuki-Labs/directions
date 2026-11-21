@@ -91,7 +91,7 @@ AIは作業を始める前に、次の3つを読む（MUST）。
 ```yaml
 ---
 description: 何のための文書かを1文で。本文で繰り返さない
-status: stable
+status: draft
 updated: 2026-11-22
 ---
 ```
