@@ -1,16 +1,10 @@
 ---
-type: Decision
 title: 文書形式の土台としてOKF v0.2を採用する
 description: directionsと全プロジェクトの文書を、Open Knowledge Format v0.2を土台にした独自ルールで書く。
-status: stable
-generated: { by: claude/opus-5.5, at: 2026-11-16T21:20:00+09:00 }
-verified:
-  - { by: human:satsuki, at: 2026-11-16T22:59:20+09:00 }
-  - { by: human:satsuki, at: 2026-11-16T23:37:39+09:00 }
-sources:
-  - resource: https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md
-    title: Open Knowledge Format SPEC v0.2
+status: deprecated
 ---
+
+> **やめた（2026-11-21）**：directions を軽くするため、OKF の決まり（type、generated、verified、index.md、log.md など）はやめた。先頭に YAML でメタデータを書く考え方だけを残した（title、description、status）。今の書き方は [AGENTS.md](/AGENTS.md) の「文書のメタデータ」にある。
 
 # 0001: 文書形式の土台としてOKF v0.2を採用する
 

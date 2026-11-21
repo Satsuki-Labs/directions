@@ -1,11 +1,7 @@
 ---
-type: Rule
 title: レビューの原則
 description: レビューする側とされる側の心構えと、指摘に決着をつけるまでの進め方を定める。
-status: stable
-generated: { by: claude/opus-5.5, at: 2026-11-21T18:23:00+09:00 }
-verified:
-  - { by: human:satsuki, at: 2026-11-21T18:24:37+09:00 }
+status: draft
 ---
 
 # レビューの原則
