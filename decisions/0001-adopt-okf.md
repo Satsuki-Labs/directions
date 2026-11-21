@@ -1,10 +1,10 @@
 ---
-title: 文書形式の土台としてOKF v0.2を採用する
 description: directionsと全プロジェクトの文書を、Open Knowledge Format v0.2を土台にした独自ルールで書く。
 status: deprecated
+updated: 2026-11-21
 ---
 
-> **やめた（2026-11-21）**：directions を軽くするため、OKF の決まり（type、generated、verified、index.md、log.md など）はやめた。先頭に YAML でメタデータを書く考え方だけを残した（title、description、status）。今の書き方は [AGENTS.md](/AGENTS.md) の「文書のメタデータ」にある。
+> **やめた（2026-11-21）**：directions を軽くするため、OKF の決まり（type、generated、verified、index.md、log.md など）はやめた。先頭に YAML でメタデータを書く考え方だけを残した。今の書き方は [プロジェクトの進め方](/project.md) の「メタデータ」にある。
 
 # 0001: 文書形式の土台としてOKF v0.2を採用する
 

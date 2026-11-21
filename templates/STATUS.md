@@ -1,7 +1,7 @@
 ---
-title: 現在地
 description: 全体の現在地、動いている作業票、次の作業。30行以内。
 status: draft
+updated: <YYYY-MM-DD>
 ---
 
 # 現在地

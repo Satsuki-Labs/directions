@@ -1,7 +1,7 @@
 ---
-title: <作業票の名前>
 description: <何をする作業かを1文で>
 status: draft
+updated: <YYYY-MM-DD>
 ---
 
 # <作業票の名前>

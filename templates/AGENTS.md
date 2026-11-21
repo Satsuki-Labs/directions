@@ -1,12 +1,10 @@
 ---
-title: <プロジェクト名>
 description: <このプロジェクトが何かを1文で>
 status: draft
+updated: <YYYY-MM-DD>
 ---
 
 # <プロジェクト名>
-
-<このプロジェクトが何かを1文で>
 
 全プロジェクト共通のルールは directions にある。進め方は directions の project.md に従う。
 
