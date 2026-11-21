@@ -7,6 +7,7 @@ generated: { by: claude/opus-5.5, at: 2026-11-16T23:30:00+09:00 }
 verified:
   - { by: human:satsuki, at: 2026-11-16T23:45:57+09:00 }
   - { by: human:satsuki, at: 2026-11-20T20:03:23+09:00 }
+  - { by: human:satsuki, at: 2026-11-21T18:22:08+09:00 }
 folders:
   phase:
     - { name: workflow, role: 進め方とAIとの協働（作業の流れ、止まって聞く場面、報告、承認、ai-workspaceの使い方） }
@@ -49,6 +50,11 @@ folders:
 3. 複数の段階にまたがるルールは、その作業をする段階のフォルダに置き、ほかからはリンクする。例：PRのレビューで何を見るかは `review/`、PRの出し方は `git/`。
 
 同じ内容を複数の場所に書いてはならない（MUST NOT）。
+
+## 書いた後の確認
+文書を書いたり直したりしたら、確認を求める前に、ほかの全文書と照らして次を確かめる（MUST）。見つけたら先に直し、確かめたことを報告する。
+- 食い違うルールがないか
+- 同じ内容がほかに書かれていないか
 
 ## decisions/ の範囲
 - directionsの `decisions/` には、directionsのルールそのものについての判断だけを置く。
