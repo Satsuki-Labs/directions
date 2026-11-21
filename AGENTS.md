@@ -1,6 +1,6 @@
 ---
 description: 全プロジェクト共通の作業ルール。役割ごとの決まり、ファイルの形、文書の書き方と、最初に読むものを定める。
-status: stable
+status: draft
 updated: 2026-11-22
 ---
 
@@ -68,7 +68,7 @@ AIは作業を始める前に、次の3つを読む（MUST）。
 | 置き場所 | 中身 |
 |---|---|
 | `AGENTS.md` | 入口。共通の決まりは directions に、そのプロジェクトのことは `PROJECT.md` にあると示す。どのプロジェクトでも同じ文にする |
-| `CLAUDE.md`・`GEMINI.md` | `AGENTS.md` を読み込ませるだけのもの。Claude と Gemini は、`AGENTS.md` を自動では読まないため |
+| `CLAUDE.md` | `AGENTS.md` を読み込ませるだけのもの。Claude は、`AGENTS.md` を自動では読まないため |
 | `PROJECT.md` | そのプロジェクトだけのこと（設定、will、忘れてはいけない指示） |
 | `docs/req-<名前>.md` | 要件。何を、なぜ作るか。誰が使い、何ができれば完成か |
 | `docs/spec-<名前>.md` | 仕様。要件をどう実現するか。構成、データ、API、画面の動きなど |
@@ -98,7 +98,7 @@ updated: 2026-11-22
 - `updated` は、最後に中身を変えた日付にする。
 - `status` の値は、下の「ステータス」に従う。
 - `PROJECT.md` と `docs/PROGRESS.md` は、書き換えながら使う文書なので、`status` を付けない。
-- `CLAUDE.md`・`GEMINI.md` は読み込ませるだけのものなので、メタデータを付けない。
+- `CLAUDE.md` は読み込ませるだけのものなので、メタデータを付けない。
 
 ### ステータス
 
