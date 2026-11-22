@@ -17,6 +17,6 @@ AIエージェント（Claude Code・Codex・Antigravity CLI）と開発する�
 
 ## つなぎ方
 各ツールの全体の設定から、`AGENTS.md` を読ませています。
-- Claude Code：`~/.claude/CLAUDE.md` で、`AGENTS.md`・`review.md`・`testing.md` を読み込む
+- Claude Code：`~/.claude/CLAUDE.md` で、`AGENTS.md`・`review.md`・`testing.md` と、学びたいことのリストを読み込む
 - Codex：`~/.codex/AGENTS.md` に、`AGENTS.md` を読むよう書く
 - Antigravity CLI：`~/.gemini/GEMINI.md` に、`AGENTS.md` を読むよう書く
