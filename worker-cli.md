@@ -1,7 +1,7 @@
 ---
 description: オーケストレーションが、作業役（Codex CLI などの CLI、またはサブエージェント）に作業票を渡し、結果を受け取るときの手順
 status: draft
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # 作業役を CLI で動かす手順
@@ -28,6 +28,25 @@ codex exec -s workspace-write --skip-git-repo-check \
 - `-o`：最後の報告だけをファイルに残す。`<N>` は1回目から順に増やし、前の報告を上書きしない。
 - 終わりの知らせを待つ。途中でログを読みに行ったり、待つための sleep を入れたりしない。
 
+## 2b. 動かす（Antigravity の CLI、agy）
+作業するリポジトリのフォルダで、バックグラウンドで動かす。全体の設定（`~/.gemini/antigravity-cli/settings.json`）には触らず、許可は1回ごとに `--settings` でファイルを渡す。
+
+```bash
+agy -p "<渡す文>"   --model <モデル>   --settings <プロジェクトの .agy/worker.json>   --add-dir <作業票のあるフォルダ>   --output-format stream-json   < /dev/null > <ai-workspace のフォルダ>/agy-log-<N>.jsonl 2> <ai-workspace のフォルダ>/agy-err-<N>.txt; echo exit=$?
+python <プロジェクトの .agy/check-run.py> <ai-workspace のフォルダ>/agy-log-<N>.jsonl
+```
+
+- **断られても終了コードは 0 になる。** ヘッドレスモードでは、許可のない操作は黙って断られ、その回はそこで終わることがある。`check-run.py` で、断られた操作（命令の拒否は `tool_info.error`、ファイルの拒否は `denied_actions`）を必ず確かめる。断られたものがあれば、4 の「止まって聞いてきたとき」と同じに扱う。
+- 報告は、stream-json の最後の `result` の `response` にある。
+- 設定ファイル（`.agy/worker.json`）の中身：
+  - `agentMode: accept-edits`（作業フォルダの中の編集だけ自動で通す）、`allowNonWorkspaceAccess: false`、`enableTerminalSandbox: true`
+  - 禁止：`git`、`terraform apply` などの書き換える命令、`ssh`、秘密の値のファイルを読むこと、作業票のフォルダや `.git` に書くこと
+- 作業票が別のリポジトリにあるときは、`--add-dir` でそのフォルダを足す。`allow` の `read_file` で外のパスを許しても、`allowNonWorkspaceAccess: false` のときは読めなかった（2026-12-03）。足したフォルダは書き込みも自動で通るので、`write_file` の禁止を必ず書く。
+- 書き方の注意（2026-12-03 に試して確かめた）：
+  - 命令の規則は、Windows では行全体に合う正規表現で書く。`` を使った正規表現は合わなかった。前に別の命令が付く形（`cd .; git ...`）も止めるため、`regex:(.*[ ;&|(])?git( .*)?` のように書く。
+  - 外のフォルダのパスは、ドライブ名を付けて `C:/...` と書く。`/dev/...` の形では合わなかった。
+  - 閉じた環境（サンドボックス）の中では、命令でも、禁止したファイル（`Get-Content` など）や `~/.ssh` は読めず、ネットにもつながらなかった。許してもいない命令（`terraform version` など）は、閉じた環境の中で動く。
+
 ## 3. 渡す文の形
 ```
 あなたは作業役です。作業票 <作業票の絶対パス> を読み、そのとおりに作業してください。
@@ -46,7 +65,7 @@ codex exec -s workspace-write --skip-git-repo-check \
 
 ## 5. 終わった後に確かめる
 報告をうのみにしない。次をオーケストレーションが自分で確かめる。
-1. `exit=0` か。報告のファイルが空でないか。空や 0 以外なら、ログの終わりを読んで原因を探す。
+1. `exit=0` か。報告のファイルが空でないか。空や 0 以外なら、ログの終わりを読んで原因を探す。agy のときは、`check-run.py` で断られた操作がないことも確かめる。
 2. `git status` と `git diff` で、変わったファイルが作業票の「変えてよいもの」の中だけか。
 3. テストと確かめの命令を、自分でも動かす。
 4. テストの差分を見て、[testing.md](/testing.md) の「やってはいけないこと」（期待を緩める、消す、skip など）がないか。作業票で認めた変更は、どれをなぜ変えたかを確かめる。
@@ -69,3 +88,4 @@ codex exec -s workspace-write --skip-git-repo-check \
 - 2026-11-30：はじめて書いた。入力待ちで止まった件から、`< /dev/null` を足した。
 - 2026-11-30：書き込みを断られた件を、よくある失敗に足した。
 - 2026-12-01：作業役の問いに答えるときは、ユーザーに聞くことを基本にした（レビューの指摘。AGENTS.md の「自分だけで決めない」とぶつかっていた）。
+- 2026-12-03：作業役を Antigravity の CLI（agy）にしたので、2b を足した。
