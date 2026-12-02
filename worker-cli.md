@@ -41,6 +41,7 @@ python <プロジェクトの .agy/check-run.py> <ai-workspace のフォルダ>/
 - 設定ファイル（`.agy/worker.json`）の中身：
   - `agentMode: accept-edits`（作業フォルダの中の編集だけ自動で通す）、`allowNonWorkspaceAccess: false`、`enableTerminalSandbox: true`
   - 禁止：`git`、`terraform apply` などの書き換える命令、`ssh`、秘密の値のファイルを読むこと、作業票のフォルダや `.git` に書くこと
+- 作業役は、リポジトリの `AGENTS.md` から directions を読みに行く。読めないとそこで止まるので、`--add-dir` で directions と learning を足し、`write_file` の禁止を書く。プロジェクトの `PROJECT.md` は、作業フォルダの外にあり読ませない（秘密の値の置き場に近いため）。そのため、作業票は `PROJECT.md` を読まなくても作業できるように書き切り、渡す文に「`PROJECT.md` は読めないので、読もうとしない」と添える（2026-12-03 に、2回止まった）。
 - 作業票が別のリポジトリにあるときは、`--add-dir` でそのフォルダを足す。`allow` の `read_file` で外のパスを許しても、`allowNonWorkspaceAccess: false` のときは読めなかった（2026-12-03）。足したフォルダは書き込みも自動で通るので、`write_file` の禁止を必ず書く。
 - 書き方の注意（2026-12-03 に試して確かめた）：
   - 命令の規則は、Windows では行全体に合う正規表現で書く。`` を使った正規表現は合わなかった。前に別の命令が付く形（`cd .; git ...`）も止めるため、`regex:(.*[ ;&|(])?git( .*)?` のように書く。
